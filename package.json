@@ -1,0 +1,17 @@
+{
+  "name": "skillsphere-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently -n backend,client \"npm --prefix backend run dev\" \"npm --prefix client run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:client": "npm --prefix client run dev",
+    "install:all": "npm --prefix backend install && npm --prefix client install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "dependencies": {
+    "mongodb": "^7.5.0"
+  }
+}
